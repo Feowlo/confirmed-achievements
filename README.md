@@ -1,8 +1,8 @@
-# Confirmed achievements: the mirror
+# Tengu confirmed achievements (mirror)
 
-The achievements that enough players of Tengu have earned, for the times when its server is down. Nothing in it says who earned them.
+This is the mirror of the achievements that enough Tengu players have earned. It's used when the main server is down. It doesn't say who earned them.
 
-Every hour the list is taken from the server when it is newer. When the server is down or has lost its list, the one here stays.
+The mirror updates every hour when the server has a newer list. If the server is down or has lost its list, the last one stays here.
 Contact: feowlo@proton.me.
 
 The program is free software under the GNU GPL, version 3 or later (`LICENSE`).
